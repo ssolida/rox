@@ -113,6 +113,8 @@
                  data-gallery="profile-gallery-{{ profile_language }}"
                  data-type="image"
                  data-caption="{{ picture.title|e('html_attr') }}"
+                 data-thumb="{{ url('gallery_image', {id: picture.id, size: 'medium'}) }}"
+                 data-width="{{ picture.width }}" data-height="{{ picture.height }}"
                  aria-label="{{ picture.title|e('html_attr') }}"></a>
             {% endfor %}
           </div>
